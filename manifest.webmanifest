@@ -1,0 +1,27 @@
+{
+  "name": "Pookie's Quest 2 VR: Ultimate (Easy)",
+  "short_name": "Pookie Quest VR",
+  "description": "Pookie's Quest 2: Ultimate Deluxe Edition Easy VR. Rescue Ginger across 50 haunted maze levels and 5 bosses. Created by Shaun Morgan.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#160a24",
+  "theme_color": "#160a24",
+  "orientation": "landscape",
+  "lang": "en",
+  "ovr_package_name": "com.shauniverse.pookiequest2vr",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
